@@ -1,7 +1,7 @@
 {
   "Product": "wowf",
-  "Version": "1.60.1.71139",
-  "BuildName": "WOW-71139patch1.60.1_Retail",
+  "Version": "1.60.1.71346",
+  "BuildName": "WOW-71346patch1.60.1_Retail",
   "ProjectId": 18,
   "ProjectCodeName": "Camelot",
   "TotalSystems": 612,
@@ -66141,6 +66141,12 @@
               "Type": "ViewRaidSize",
               "Value": "2",
               "Nilable": false
+            },
+            {
+              "Name": "Twenty",
+              "Type": "ViewRaidSize",
+              "Value": "3",
+              "Nilable": false
             }
           ]
         },
@@ -99600,6 +99606,9 @@
         {
           "Name": "GetDistance",
           "FullName": "C_Navigation.GetDistance",
+          "Attributes": {
+            "RequiresPlayerPositionAccess": "true"
+          },
           "Arguments": [],
           "Returns": [
             {

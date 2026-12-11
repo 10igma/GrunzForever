@@ -1384,5 +1384,17 @@
     "RuleValue": 0,
     "RuleType": 0,
     "_DataSource": "Db2"
+  },
+  {
+    "ID": 279,
+    "RuleValue": 1,
+    "RuleType": 0,
+    "_DataSource": "Db2"
+  },
+  {
+    "ID": 280,
+    "RuleValue": 0,
+    "RuleType": 2,
+    "_DataSource": "Db2"
   }
 ]

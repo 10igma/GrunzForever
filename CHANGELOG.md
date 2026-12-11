@@ -2,6 +2,16 @@
 
 Alle relevanten Änderungen an **GrunzForever** und den dokumentierten **WoW: Classic Forever (`wowf` / `Camelot`)** Builds werden hier festgehalten.
 
+## [0.8.0] - 2026-12-11
+
+### Hinzugefügt
+- **Grosses Inhalts- & Klassen-Update (`wowf` Build `1.60.1.71346` + Live-Hotfixes):**
+  - Neuer Build-zu-Build-Diff [`docs/diffs/1.60.1.71139_to_1.60.1.71346.md`](docs/diffs/1.60.1.71139_to_1.60.1.71346.md) und Manifest [`data/manifests/_ExtractionManifest_1.60.1.71346.json`](data/manifests/_ExtractionManifest_1.60.1.71346.json) (`331` Tabellen / `+8` neu: `AreaTriggerActionSet`, `AreaTriggerCreateProperties`, `DecalProperties`, `ExpectedStat`, `GameObjectDisplayInfoXSoundKit`, `PlayerExpectedStat`, `TextureBlendSet`, `VehicleSeat`, `1,506,077` Datensätze / `+3,730` Zeilen, `50,031` Valid- & `13,207` Delete-Hotfixes).
+  - **Neuer Raid `The Barrow Deeps` (`Map 3052`) & T0.5-Bosse:** `22` neue `DungeonEncounter` (u. a. `Amethrax`, `Elder Tangleclaw`, `Chillhowl`, `Sonya Darkhallow`, `Umbrinoth` in `The Barrow Deeps` sowie die T0.5-Bosse `Theldren`, `Isalien`, `Jarien and Sothos`, `Mor Grayhoof`), `2` neue Transport-Maps (`3217` `Dalaran Skycuter`, `3218` `Mulgore Skycuter`), `3` neue `AreaTable`-Zonen (`The Barrow Deeps`, `The Eventide`, `Sunken Hollow`), `+28` `TimeEventData`-Einträge und `2` neue `Cfg_GameRules` (`ID 279` & `280`).
+  - **Tier-1-Epic-Sets (iLvl 65) & Set-Bonus-Rework:** `+403` neue Items (komplette iLvl-65-Epic-Sets *Grovekeeper*, *Spiritcaller*, *Justice*, *of Conviction*, *of Glory*, *Wildstalker's*, *Demonheart*, *Grimstitch*, *Manaflare* sowie `291869` `Wild God's Blessing` & `284042` `Eluvi'tor`), umfassendes Rework fast aller Tier-1-2P/3P/4P/5P-Setboni (Krieger, Magier, Priester, Schamane, Jäger, Druide, Schurke, Paladin) sowie `114` modifizierte Items (`Craftsman's Writs` `ReqLvl 10 -> 20/35`, `SellPrice`-Anpassungen auf `Felblood Soul Bag` & Boss-Trophäen).
+  - **Klassen-Updates (`+88` neue, `49` modifizierte Spells):** Hexenmeister-`Life Tap` (verbessertes Aderlass erhöht keine Lebens-Kosten mehr), Schamanen-`Maelstrom Weapon` (+Spell-Hit & +Lightning-Bolt-Schaden) & `Call of Thunder` (-Manakosten), Schurken-`Boot Knife` (-Energiekosten für nächsten Finisher), Jäger-`Strider Kick` (teilt CD mit Aimed/Multi-Shot) & `Explosive Trap`-Split, Rang-5-Wiederbelebungs-Overrides (`Resurrection`/`Redemption`/`Revive`/`Ancestral Spirit`).
+  - **Camelot Lua-API:** Neuer Enum-Wert `Enum.ViewRaidSize.Twenty = 3` (20-Spieler-Raidgrösse) und `RequiresPlayerPositionAccess = true` auf `C_Navigation.GetDistance`.
+
 ## [0.7.0] - 2026-11-26
 
 ### Hinzugefügt
