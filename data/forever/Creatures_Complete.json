@@ -1262,6 +1262,21 @@
     "DataSource": "Db2"
   },
   {
+    "ID": 95216,
+    "Name": "Master of the Vaults",
+    "Classification": 0,
+    "CreatureTypeID": 10,
+    "CreatureTypeName": "Not specified",
+    "DisplayIDs": [
+      11686,
+      0,
+      0,
+      0
+    ],
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115043
+  },
+  {
     "ID": 121295,
     "Name": "Invisible Stalker",
     "Classification": 0,

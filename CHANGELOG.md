@@ -2,6 +2,15 @@
 
 Alle relevanten Änderungen an **GrunzForever** und den dokumentierten **WoW: Classic Forever (`wowf` / `Camelot`)** Builds werden hier festgehalten.
 
+## [0.9.0] - 2026-12-26
+
+### Hinzugefügt
+- **Raid-Loot- & Klassen-Update (`wowf` Build `1.60.1.71619` + Live-Hotfixes bis `PushId 115258`):**
+  - Neuer Build-zu-Build-Diff [`docs/diffs/1.60.1.71346_to_1.60.1.71619.md`](docs/diffs/1.60.1.71346_to_1.60.1.71619.md) und Manifest [`data/manifests/_ExtractionManifest_1.60.1.71619.json`](data/manifests/_ExtractionManifest_1.60.1.71619.json) (`331` Tabellen, `1,506,454` Datensätze / `+377` Zeilen, `52,713` Valid- & `13,426` Delete-Hotfixes über `200` neue `PushId`-Wellen).
+  - **`The Barrow Deeps` Raid-Loot (`+72` neue Items, iLvl `70–75` Epics) & Tier-1-ItemLevel-Buff (`685` modifizierte Items):** Komplette Raid-Drops inkl. iLvl-75-Epics (`Thaloruun, Crown of the Wild King`, `Talons of the Iron Raven`, `Paradox Band`, `Locket of Forbidden Love`, `Armplates of Dominion`, `Blackthorne Boots`), iLvl-70/72-Boss-Drops (`Left/Right Tusk of Umbrinoth`, `Umbrinoth's Heart`, `Sonya's Darkened Glaive`, `Quel'Shalla, the Perfect Darkness`, `Drazhuul, Harvester of Empires`, `Buriza-Do Kyanon`, `Mossmane Groverunner` Epic-Mount) sowie Aufwertung aller Tier-1-Sets (*Grovekeeper*, *Spiritcaller*, *Justice*, *of Conviction*, *of Glory*, *Wildstalker's*, *Demonheart*, *Grimstitch*, *Manaflare*) und `Wild God's Blessing` von `iLvl 65` auf **`iLvl 70/72`**.
+  - **Klassen-Updates (`+15` neue, `24` modifizierte Spells):** Priester-`Power Infusion` (`10060`) wirkt nun auf Priester **und** Ziel gleichzeitig; Paladin-`Infusion of Light` (`426065`) gilt für die volle Buff-Dauer; Krieger-`Mortal Strike` (`$s3%` Waffenschaden), `Enrage` (zweistufig inkl. Crit-Proc), `Bastion` (Physical damage) und `Spearing Strike` (+Wut-Erzeugung & Bonus gegen Absorb-Effekte); Magier-`Winter's Chill` (Downranking-Reduktion); Untote-`Touch of the Grave` (125 % Heilung); `Warlock Pet Scaling` (`1337545`); Mount-Umbenennungen (`Mossmane Groverunner`, `Shadowsong Prowler`).
+  - **Client-Daten:** Neue Kreatur `95216` `Master of the Vaults` (`PushId 115043`), `Cfg_GameRules ID 281`, `Cfg_Regions ID 1312..1313` sowie `TransmogHoliday` (`+2`).
+
 ## [0.8.0] - 2026-12-11
 
 ### Hinzugefügt

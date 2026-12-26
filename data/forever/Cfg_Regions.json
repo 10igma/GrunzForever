@@ -1396,7 +1396,7 @@
     "Challenge_origin": 1135695600,
     "Cfg_TimeEventRegionGroupID": 1,
     "_DataSource": "Db2PlusHotfix",
-    "_HotfixPushID": 113045
+    "_HotfixPushID": 114034
   },
   {
     "ID": 1180,
@@ -1408,7 +1408,7 @@
     "Challenge_origin": 1135810800,
     "Cfg_TimeEventRegionGroupID": 2,
     "_DataSource": "Db2PlusHotfix",
-    "_HotfixPushID": 113045
+    "_HotfixPushID": 114034
   },
   {
     "ID": 1181,
@@ -1420,7 +1420,7 @@
     "Challenge_origin": 1135753200,
     "Cfg_TimeEventRegionGroupID": 3,
     "_DataSource": "Db2PlusHotfix",
-    "_HotfixPushID": 113045
+    "_HotfixPushID": 114034
   },
   {
     "ID": 1182,
@@ -1432,7 +1432,7 @@
     "Challenge_origin": 1135810800,
     "Cfg_TimeEventRegionGroupID": 4,
     "_DataSource": "Db2PlusHotfix",
-    "_HotfixPushID": 113045
+    "_HotfixPushID": 114034
   },
   {
     "ID": 1183,
@@ -2720,6 +2720,28 @@
     "Region_group_mask": 9,
     "Challenge_origin": 1135695600,
     "Cfg_TimeEventRegionGroupID": 6,
+    "_DataSource": "Db2"
+  },
+  {
+    "ID": 1312,
+    "Tag": "US",
+    "Name_lang": "",
+    "Region_ID": 313,
+    "Raidorigin": 1127232000,
+    "Region_group_mask": 9,
+    "Challenge_origin": 1135695600,
+    "Cfg_TimeEventRegionGroupID": 1,
+    "_DataSource": "Db2"
+  },
+  {
+    "ID": 1313,
+    "Tag": "US",
+    "Name_lang": "",
+    "Region_ID": 1313,
+    "Raidorigin": 1127228400,
+    "Region_group_mask": 9,
+    "Challenge_origin": 0,
+    "Cfg_TimeEventRegionGroupID": 1,
     "_DataSource": "Db2"
   }
 ]

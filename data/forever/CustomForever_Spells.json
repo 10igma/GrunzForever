@@ -299,7 +299,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 172,
@@ -586,7 +586,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 475,
@@ -762,7 +762,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 589,
@@ -866,7 +866,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 603,
@@ -1140,7 +1140,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 704,
@@ -1373,7 +1373,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 783,
@@ -1692,7 +1692,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 1008,
@@ -1833,7 +1833,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 1079,
@@ -1845,7 +1845,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 1082,
@@ -1961,7 +1961,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1130,
@@ -2063,7 +2063,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1244,
@@ -2075,7 +2075,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1245,
@@ -2087,7 +2087,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1430,
@@ -2155,7 +2155,7 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1460,
@@ -2167,7 +2167,7 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1461,
@@ -2179,7 +2179,7 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 1462,
@@ -2257,7 +2257,7 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
   },
   {
     "ID": 1513,
@@ -2908,7 +2908,7 @@
     "SpellIconFileDataID": 132310,
     "Icon": "Interface\\ICONS\\ABILITY_SAP.BLP",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113483
+    "HotfixPushID": 112758
   },
   {
     "ID": 2090,
@@ -2966,7 +2966,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 2120,
@@ -3302,7 +3302,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 2800,
@@ -3629,7 +3629,7 @@
     "SpellIconFileDataID": 134717,
     "Icon": "Interface\\ICONS\\INV_Potion_06.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113082
+    "HotfixPushID": 114992
   },
   {
     "ID": 3168,
@@ -3650,6 +3650,17 @@
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112720
+  },
+  {
+    "ID": 3223,
+    "Name": "Troll's Blood Elixir",
+    "Description": "Regenerate $s1 health every 5 sec for $d.",
+    "AuraDescription": "Regenerate $s1 health every 5 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134860,
+    "Icon": "Interface\\ICONS\\INV_Potion_80.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
   },
   {
     "ID": 3267,
@@ -4475,7 +4486,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 5234,
@@ -4487,7 +4498,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 5242,
@@ -4599,7 +4610,7 @@
     "SpellIconFileDataID": 132276,
     "Icon": "Interface\\ICONS\\Ability_Racial_BearForm.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113695
+    "HotfixPushID": 112758
   },
   {
     "ID": 5500,
@@ -5044,7 +5055,7 @@
     "SpellIconFileDataID": 135991,
     "Icon": "Interface\\ICONS\\Spell_MageArmor.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 6127,
@@ -5606,7 +5617,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112864
   },
   {
     "ID": 6574,
@@ -5617,7 +5628,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112758
   },
   {
     "ID": 6651,
@@ -5723,7 +5734,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 6760,
@@ -5734,7 +5745,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 6761,
@@ -5745,7 +5756,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 6762,
@@ -5756,7 +5767,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 6768,
@@ -5779,7 +5790,7 @@
     "SpellIconFileDataID": 132310,
     "Icon": "Interface\\ICONS\\ABILITY_SAP.BLP",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113483
+    "HotfixPushID": 112758
   },
   {
     "ID": 6772,
@@ -6022,7 +6033,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 7153,
@@ -6076,7 +6087,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 7301,
@@ -6088,7 +6099,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 7302,
@@ -6100,7 +6111,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 7320,
@@ -6192,7 +6203,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112758
   },
   {
     "ID": 7384,
@@ -6436,6 +6447,17 @@
     "Icon": "Interface\\ICONS\\Spell_Fire_FireBolt.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112720
+  },
+  {
+    "ID": 7844,
+    "Name": "Fire Power",
+    "Description": "Increases spell fire damage by up to $s1 for $d.",
+    "AuraDescription": "Fire damage dealt by spells and abilities is increased by up to $s1.",
+    "SchoolMask": 4,
+    "SpellIconFileDataID": 134835,
+    "Icon": "Interface\\ICONS\\INV_Potion_55.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
   },
   {
     "ID": 7887,
@@ -6838,6 +6860,17 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 8076,
+    "Name": "Strength of Earth",
+    "Subtext": "Rank 1",
+    "AuraDescription": "Increases Strength by $s1.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136023,
+    "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
   },
   {
     "ID": 8078,
@@ -7243,6 +7276,28 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 8162,
+    "Name": "Strength of Earth",
+    "Subtext": "Rank 2",
+    "AuraDescription": "Increases Strength by $s1.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136023,
+    "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 8163,
+    "Name": "Strength of Earth",
+    "Subtext": "Rank 3",
+    "AuraDescription": "Increases Strength by $s1.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136023,
+    "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
   },
   {
     "ID": 8166,
@@ -8185,7 +8240,7 @@
     "SpellIconFileDataID": 136114,
     "Icon": "Interface\\ICONS\\Spell_Nature_Windfury.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114091
+    "HotfixPushID": 112864
   },
   {
     "ID": 8621,
@@ -8207,7 +8262,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 8624,
@@ -8218,7 +8273,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 8627,
@@ -8253,7 +8308,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 8632,
@@ -8265,7 +8320,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 8633,
@@ -8277,7 +8332,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 8637,
@@ -8336,7 +8391,7 @@
     "SpellIconFileDataID": 132354,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Riposte.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 8649,
@@ -8348,7 +8403,7 @@
     "SpellIconFileDataID": 132354,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Riposte.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 8650,
@@ -8360,7 +8415,7 @@
     "SpellIconFileDataID": 132354,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Riposte.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 8676,
@@ -8525,7 +8580,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 8910,
@@ -8549,7 +8604,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 8918,
@@ -9070,7 +9125,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 9493,
@@ -9082,7 +9137,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 9578,
@@ -9199,7 +9254,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 9754,
@@ -9222,7 +9277,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 9758,
@@ -9618,7 +9673,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 9885,
@@ -9630,7 +9685,7 @@
     "SpellIconFileDataID": 136078,
     "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 9888,
@@ -9675,7 +9730,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 9896,
@@ -9687,7 +9742,7 @@
     "SpellIconFileDataID": 132152,
     "Icon": "Interface\\ICONS\\Ability_GhoulFrenzy.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 9898,
@@ -9758,7 +9813,7 @@
     "SpellIconFileDataID": 136104,
     "Icon": "Interface\\ICONS\\Spell_Nature_Thorns.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113676
+    "HotfixPushID": 112864
   },
   {
     "ID": 9912,
@@ -9839,6 +9894,17 @@
     "Icon": "Interface\\ICONS\\Spell_Arcane_PortalStormWind.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112864
+  },
+  {
+    "ID": 10060,
+    "Name": "Power Infusion",
+    "Description": "Infuses the Priest and their target with power, increasing their spell damage and healing done by $s2% for $d.",
+    "AuraDescription": "Spell damage and healing done increased by $s2%.",
+    "SchoolMask": 2,
+    "SpellIconFileDataID": 135939,
+    "Icon": "Interface\\ICONS\\Spell_Holy_PowerInfusion.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115007
   },
   {
     "ID": 10074,
@@ -9972,7 +10038,7 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 10157,
@@ -9984,7 +10050,7 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 10159,
@@ -10323,7 +10389,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 10220,
@@ -10335,7 +10401,7 @@
     "SpellIconFileDataID": 135843,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostArmor02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 10223,
@@ -10846,6 +10912,17 @@
     "HotfixPushID": 113341
   },
   {
+    "ID": 10441,
+    "Name": "Strength of Earth",
+    "Subtext": "Rank 4",
+    "AuraDescription": "Increases Strength by $s1.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136023,
+    "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
     "ID": 10442,
     "Name": "Strength of Earth Totem",
     "Subtext": "Rank 4",
@@ -11185,7 +11262,7 @@
     "SpellIconFileDataID": 136114,
     "Icon": "Interface\\ICONS\\Spell_Nature_Windfury.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114091
+    "HotfixPushID": 112864
   },
   {
     "ID": 10609,
@@ -11206,7 +11283,7 @@
     "SpellIconFileDataID": 136114,
     "Icon": "Interface\\ICONS\\Spell_Nature_Windfury.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114091
+    "HotfixPushID": 112864
   },
   {
     "ID": 10612,
@@ -11672,7 +11749,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 10938,
@@ -11684,7 +11761,7 @@
     "SpellIconFileDataID": 135987,
     "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 10941,
@@ -11753,7 +11830,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 10952,
@@ -11765,7 +11842,7 @@
     "SpellIconFileDataID": 135926,
     "Icon": "Interface\\ICONS\\Spell_Holy_InnerFire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 10953,
@@ -11907,7 +11984,7 @@
     "SpellIconFileDataID": 135846,
     "Icon": "Interface\\ICONS\\Spell_Frost_FrostBolt02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113278
+    "HotfixPushID": 112709
   },
   {
     "ID": 11071,
@@ -11964,12 +12041,12 @@
   {
     "ID": 11180,
     "Name": "Winter's Chill",
-    "Description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times.",
+    "Description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a $m2% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by $12579s1% and it gains an additional $s3% of your spell damage, stacking up to $s1 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 135836,
     "Icon": "Interface\\ICONS\\Spell_Frost_ChillingBlast.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113278
+    "HotfixPushID": 112864
   },
   {
     "ID": 11189,
@@ -11991,7 +12068,7 @@
     "SpellIconFileDataID": 132354,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Riposte.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 11198,
@@ -12003,7 +12080,7 @@
     "SpellIconFileDataID": 132354,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Riposte.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 11201,
@@ -12173,7 +12250,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 11290,
@@ -12185,7 +12262,7 @@
     "SpellIconFileDataID": 132297,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Garrote.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115245
   },
   {
     "ID": 11293,
@@ -12219,7 +12296,7 @@
     "SpellIconFileDataID": 132310,
     "Icon": "Interface\\ICONS\\ABILITY_SAP.BLP",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113483
+    "HotfixPushID": 112758
   },
   {
     "ID": 11299,
@@ -12230,7 +12307,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 11300,
@@ -12241,7 +12318,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 11303,
@@ -12356,6 +12433,18 @@
     "HotfixPushID": 113341
   },
   {
+    "ID": 11371,
+    "Name": "Gift of Arthas",
+    "Subtext": "Rank 1",
+    "Description": "Increases resistance to shadow by $s1.  If an enemy strikes the imbiber, the attacker has a 30% chance of being inflicted with disease that increases their damage taken by $11374s1 for $11374d.  Lasts for $d.",
+    "AuraDescription": "Increases shadow resist by $s1 and may disease attackers.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 134808,
+    "Icon": "Interface\\ICONS\\INV_Potion_28.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
     "ID": 11374,
     "Name": "Gift of Arthas",
     "Description": "Increases physical damage taken by $s1 for $d",
@@ -12375,6 +12464,17 @@
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114504
+  },
+  {
+    "ID": 11390,
+    "Name": "Arcane Elixir",
+    "Description": "Increases spell damage by up to $s1 for $d.",
+    "AuraDescription": "Magical damage dealt by spells and abilities is increased by up to $s1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134810,
+    "Icon": "Interface\\ICONS\\INV_Potion_30.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
   },
   {
     "ID": 11400,
@@ -12496,7 +12596,7 @@
     "SpellIconFileDataID": 134828,
     "Icon": "Interface\\ICONS\\INV_Potion_48.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114056
+    "HotfixPushID": 114992
   },
   {
     "ID": 11475,
@@ -12506,6 +12606,17 @@
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112864
+  },
+  {
+    "ID": 11538,
+    "Name": "Frostbolt",
+    "Description": "Inflicts Frost damage to an enemy and reduces its movement speed for $d.",
+    "AuraDescription": "Reduced movement speed.",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135846,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostBolt02.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
   },
   {
     "ID": 11543,
@@ -12759,7 +12870,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112758
   },
   {
     "ID": 11601,
@@ -12770,7 +12881,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112758
   },
   {
     "ID": 11604,
@@ -13532,13 +13643,13 @@
     "ID": 12294,
     "Name": "Mortal Strike",
     "Subtext": "Rank 1",
-    "Description": "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
+    "Description": "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
     "AuraDescription": "Healing effects reduced by $s1%.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 132355,
     "Icon": "Interface\\ICONS\\Ability_Warrior_SavageBlow.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114300
+    "HotfixPushID": 114967
   },
   {
     "ID": 12299,
@@ -13549,6 +13660,16 @@
     "Icon": "Interface\\ICONS\\Spell_Holy_Devotion.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112758
+  },
+  {
+    "ID": 12317,
+    "Name": "Enrage",
+    "Description": "Gives you a $m2% chance to deal $m1% increased Physical damage after being the victim of any damaging attack, and a $h% chance to deal $m3% increased Physical damage after being the victim of a Critical Strike. Lasts $12880d.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136224,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_UnholyFrenzy.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114967
   },
   {
     "ID": 12321,
@@ -13570,6 +13691,17 @@
     "Icon": "Interface\\ICONS\\Ability_Warrior_Challange.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112720
+  },
+  {
+    "ID": 12328,
+    "Name": "Death Wish",
+    "Description": "When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.",
+    "AuraDescription": "Increases physical damage by $s1%.  Reduces armor and all resistances by $s3%.  Immune to Fear effects.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136146,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_DeathPact.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115209
   },
   {
     "ID": 12329,
@@ -13691,7 +13823,7 @@
     "SpellIconFileDataID": 135836,
     "Icon": "Interface\\ICONS\\Spell_Frost_ChillingBlast.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113020
+    "HotfixPushID": 112864
   },
   {
     "ID": 12670,
@@ -13788,6 +13920,16 @@
     "Icon": "Interface\\ICONS\\Ability_Warrior_DecisiveStrike.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113539
+  },
+  {
+    "ID": 12880,
+    "Name": "Enrage",
+    "AuraDescription": "Physical damage done increased by $w1%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136224,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_UnholyFrenzy.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114967
   },
   {
     "ID": 12906,
@@ -14676,7 +14818,7 @@
     "SpellIconFileDataID": 136136,
     "Icon": "Interface\\ICONS\\Spell_Shadow_Curse.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113483
+    "HotfixPushID": 112758
   },
   {
     "ID": 14279,
@@ -14788,7 +14930,7 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
   },
   {
     "ID": 14295,
@@ -14799,7 +14941,7 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
   },
   {
     "ID": 14302,
@@ -15071,7 +15213,17 @@
     "SpellIconFileDataID": 135898,
     "Icon": "Interface\\ICONS\\Spell_Holy_DivineSpirit.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 14795,
+    "Name": "Venomhide Poison",
+    "AuraDescription": "Target takes $s1 nature damage every $t1 seconds.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 132290,
+    "Icon": "Interface\\ICONS\\Ability_Rogue_DualWeild.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
   },
   {
     "ID": 14798,
@@ -15093,7 +15245,7 @@
     "SpellIconFileDataID": 135898,
     "Icon": "Interface\\ICONS\\Spell_Holy_DivineSpirit.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 14819,
@@ -15105,7 +15257,7 @@
     "SpellIconFileDataID": 135898,
     "Icon": "Interface\\ICONS\\Spell_Holy_DivineSpirit.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 14895,
@@ -15211,6 +15363,16 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_EarthBind.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 15117,
+    "Name": "Chain Lightning",
+    "Description": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, causing Nature damage to each.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136015,
+    "Icon": "Interface\\ICONS\\Spell_Nature_ChainLightning.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
   },
   {
     "ID": 15207,
@@ -15424,6 +15586,16 @@
     "HotfixPushID": 114672
   },
   {
+    "ID": 15389,
+    "Name": "Lesser Arcane Amalgamation",
+    "Description": "Permanently adds 150 hit points to a leg or head slot item. Does not stack with other enchantments for the selected equipment slot.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136235,
+    "Icon": "Interface\\ICONS\\TEMP.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114776
+  },
+  {
     "ID": 15407,
     "Name": "Mind Flay",
     "Subtext": "Rank 1",
@@ -15476,6 +15648,27 @@
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113040
+  },
+  {
+    "ID": 15536,
+    "Name": "Fireball",
+    "Description": "Inflicts Fire damage to an enemy.",
+    "SchoolMask": 4,
+    "SpellIconFileDataID": 135812,
+    "Icon": "Interface\\ICONS\\Spell_Fire_FlameBolt.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
+    "ID": 15572,
+    "Name": "Sunder Armor",
+    "Description": "Hacks at an enemy's armor, reducing it by $s1 per Sunder Armor. Can be applied up to 5 times. Lasts $d.",
+    "AuraDescription": "Reduced armor.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132363,
+    "Icon": "Interface\\ICONS\\Ability_Warrior_Sunder.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115050
   },
   {
     "ID": 15588,
@@ -15563,6 +15756,36 @@
     "HotfixPushID": 113837
   },
   {
+    "ID": 15748,
+    "Name": "Freeze Rookery Egg",
+    "Description": "Freeze a nearby Rookery Egg.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136235,
+    "Icon": "Interface\\ICONS\\TEMP.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115014
+  },
+  {
+    "ID": 15822,
+    "Name": "Dreamless Sleep",
+    "Description": "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.",
+    "AuraDescription": "Dreamless Sleep.",
+    "SchoolMask": 32,
+    "SpellIconFileDataID": 136090,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Sleep.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115185
+  },
+  {
+    "ID": 15851,
+    "Name": "Dragonbreath Chili",
+    "SchoolMask": 4,
+    "SpellIconFileDataID": 135818,
+    "Icon": "Interface\\ICONS\\SPELL_FIRE_INCINERATE.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
     "ID": 16038,
     "Name": "Call of Flame",
     "Description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by $m1%, as well as increases the duration of your Flame Shock spell by ${$m3/1000} sec.",
@@ -15570,7 +15793,7 @@
     "SpellIconFileDataID": 135817,
     "Icon": "Interface\\ICONS\\Spell_Fire_Immolation.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113282
+    "HotfixPushID": 112709
   },
   {
     "ID": 16039,
@@ -15621,7 +15844,7 @@
     "SpellIconFileDataID": 136111,
     "Icon": "Interface\\ICONS\\Spell_Nature_UnrelentingStorm.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113282
+    "HotfixPushID": 112864
   },
   {
     "ID": 16177,
@@ -15633,6 +15856,16 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_UndyingStrength.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112758
+  },
+  {
+    "ID": 16178,
+    "Name": "Purification",
+    "Description": "Increases the effectiveness of your healing spells by $m1% and reduces the cast time of Healing Wave and Chain Heal by ${$m3/-1000}.1 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135865,
+    "Icon": "Interface\\ICONS\\Spell_Frost_WizardMark.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115007
   },
   {
     "ID": 16181,
@@ -15739,7 +15972,7 @@
     "SpellIconFileDataID": 134319,
     "Icon": "Interface\\ICONS\\INV_Misc_MonsterScales_17.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114056
+    "HotfixPushID": 112758
   },
   {
     "ID": 16322,
@@ -15927,6 +16160,16 @@
     "HotfixPushID": 113483
   },
   {
+    "ID": 16538,
+    "Name": "Bastion",
+    "Description": "Increases all Physical damage you deal by $s1% while a shield is equipped.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134950,
+    "Icon": "Interface\\ICONS\\INV_Shield_04.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115187
+  },
+  {
     "ID": 16578,
     "Name": "Elemental Alacrity",
     "Description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by ${$m1/-1000}.2 sec.",
@@ -16005,7 +16248,7 @@
     "SpellIconFileDataID": 136141,
     "Icon": "Interface\\ICONS\\Spell_Shadow_DarkRitual.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113278
+    "HotfixPushID": 112709
   },
   {
     "ID": 16785,
@@ -16198,7 +16441,7 @@
     "SpellIconFileDataID": 134872,
     "Icon": "Interface\\ICONS\\INV_Potion_92.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114056
+    "HotfixPushID": 112758
   },
   {
     "ID": 17039,
@@ -16303,6 +16546,17 @@
     "Icon": "Interface\\ICONS\\INV_Potion_92.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112758
+  },
+  {
+    "ID": 17229,
+    "Name": "Winterspring Frostsaber",
+    "Description": "Summons and dismisses a rideable Winterspring Frostsaber.  This is a very fast mount.",
+    "AuraDescription": "$?j1g[Increases ground speed by $j1g%. ][]",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132252,
+    "Icon": "Interface\\ICONS\\Ability_Mount_PinkTiger.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
   },
   {
     "ID": 17288,
@@ -16519,7 +16773,7 @@
     "SpellIconFileDataID": 134812,
     "Icon": "Interface\\ICONS\\INV_Potion_32.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114056
+    "HotfixPushID": 114992
   },
   {
     "ID": 17539,
@@ -16929,6 +17183,17 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_LightningShield.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 18140,
+    "Name": "Blessed Sunfruit Juice",
+    "Description": "Restores $o1 mana over $d.  Must remain seated while drinking. Also increases your Spirit by $18141s1 for $18141d.",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
   },
   {
     "ID": 18141,
@@ -17446,12 +17711,12 @@
   {
     "ID": 19199,
     "Name": "Tea with Sugar",
-    "Description": "Restores $s1 health and mana.",
+    "Description": "Restores $s1 health and $s2 mana.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 136235,
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114672
+    "HotfixPushID": 114776
   },
   {
     "ID": 19226,
@@ -18054,7 +18319,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19742,
@@ -18066,7 +18331,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19750,
@@ -18100,7 +18365,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19835,
@@ -18112,7 +18377,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19836,
@@ -18124,7 +18389,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19837,
@@ -18136,7 +18401,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19838,
@@ -18148,7 +18413,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19850,
@@ -18160,7 +18425,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19852,
@@ -18172,7 +18437,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19853,
@@ -18184,7 +18449,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19854,
@@ -18196,7 +18461,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 19876,
@@ -18627,7 +18892,7 @@
     "SpellIconFileDataID": 135995,
     "Icon": "Interface\\ICONS\\Spell_Magic_MageArmor.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 20218,
@@ -18785,7 +19050,7 @@
     "SpellIconFileDataID": 132325,
     "Icon": "Interface\\ICONS\\Ability_ThunderBolt.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113139
+    "HotfixPushID": 112709
   },
   {
     "ID": 20300,
@@ -19920,6 +20185,16 @@
     "HotfixPushID": 113887
   },
   {
+    "ID": 21343,
+    "Name": "Snowball",
+    "Description": "Throw me!",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132387,
+    "Icon": "Interface\\ICONS\\INV_Ammo_Snowball.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115101
+  },
+  {
     "ID": 21393,
     "Name": "Healing Draught",
     "Description": "Restores $s1 health. This item may only be used in PvP Battlegrounds.",
@@ -19964,37 +20239,37 @@
     "ID": 21551,
     "Name": "Mortal Strike",
     "Subtext": "Rank 2",
-    "Description": "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
+    "Description": "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
     "AuraDescription": "Healing effects reduced by $s1%.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 132355,
     "Icon": "Interface\\ICONS\\Ability_Warrior_SavageBlow.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114300
+    "HotfixPushID": 114967
   },
   {
     "ID": 21552,
     "Name": "Mortal Strike",
     "Subtext": "Rank 3",
-    "Description": "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
+    "Description": "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
     "AuraDescription": "Healing effects reduced by $s1%.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 132355,
     "Icon": "Interface\\ICONS\\Ability_Warrior_SavageBlow.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114300
+    "HotfixPushID": 114967
   },
   {
     "ID": 21553,
     "Name": "Mortal Strike",
     "Subtext": "Rank 4",
-    "Description": "A vicious strike that deals weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
+    "Description": "A vicious strike that deals $s3% weapon damage plus $s2 and wounds the target, reducing the effectiveness of any healing by $s1% for $d.",
     "AuraDescription": "Healing effects reduced by $s1%.",
     "SchoolMask": 1,
     "SpellIconFileDataID": 132355,
     "Icon": "Interface\\ICONS\\Ability_Warrior_SavageBlow.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114300
+    "HotfixPushID": 114967
   },
   {
     "ID": 21562,
@@ -20006,7 +20281,7 @@
     "SpellIconFileDataID": 135941,
     "Icon": "Interface\\ICONS\\Spell_Holy_PrayerOfFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 21563,
@@ -20029,7 +20304,31 @@
     "SpellIconFileDataID": 135941,
     "Icon": "Interface\\ICONS\\Spell_Holy_PrayerOfFortitude.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 21849,
+    "Name": "Gift of the Wild",
+    "Subtext": "Rank 1",
+    "Description": "Gives the Gift of the Wild to all party and raid members, increasing armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.",
+    "AuraDescription": "Increases armor by $s1, all attributes by $s2 and all resistances by $s3.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136078,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 21850,
+    "Name": "Gift of the Wild",
+    "Subtext": "Rank 2",
+    "Description": "Gives the Gift of the Wild to all party and raid members, increasing armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.",
+    "AuraDescription": "Increases armor by $s1, all attributes by $s2 and all resistances by $s3.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136078,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
   },
   {
     "ID": 21878,
@@ -20066,13 +20365,13 @@
   {
     "ID": 21955,
     "Name": "Razorlash Root",
-    "Description": "Restores $o1 health and mana over $d.",
-    "AuraDescription": "Restores $s1 health and mana every $t1 seconds.",
+    "Description": "Restores $o1 health and $o2 mana over $d.",
+    "AuraDescription": "Restores $s1 health and $s2 mana every $t1 seconds.",
     "SchoolMask": 8,
     "SpellIconFileDataID": 134187,
     "Icon": "Interface\\ICONS\\INV_Misc_Herb_07.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114672
+    "HotfixPushID": 114776
   },
   {
     "ID": 22187,
@@ -20185,7 +20484,7 @@
     "SpellIconFileDataID": 135991,
     "Icon": "Interface\\ICONS\\Spell_MageArmor.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 22783,
@@ -20197,7 +20496,7 @@
     "SpellIconFileDataID": 135991,
     "Icon": "Interface\\ICONS\\Spell_MageArmor.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 22789,
@@ -20367,6 +20666,17 @@
     "Icon": "Interface\\ICONS\\Spell_Shadow_DeathPact.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114073
+  },
+  {
+    "ID": 23028,
+    "Name": "Arcane Brilliance",
+    "Description": "Infuses the target's party and raid with brilliance, increasing their Intellect by $s1 for $d.",
+    "AuraDescription": "Increases Intellect by $s1.",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 135869,
+    "Icon": "Interface\\ICONS\\Spell_Holy_ArcaneIntellect.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
   },
   {
     "ID": 23037,
@@ -20565,6 +20875,16 @@
     "HotfixPushID": 114504
   },
   {
+    "ID": 23580,
+    "Name": "Bloodfang",
+    "AuraDescription": "Heals $s2 damage per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136168,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_LifeDrain.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
     "ID": 23646,
     "Name": "Elemental Shield",
     "SchoolMask": 1,
@@ -20655,6 +20975,26 @@
     "Icon": "Interface\\ICONS\\Spell_Holy_Heal.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114504
+  },
+  {
+    "ID": 23698,
+    "Name": "Alterac Spring Water",
+    "Description": "Restores $o1 mana over $d.  Must remain seated while drinking. Also increases your Spirit by $18141s1 for $18141d.",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 23722,
+    "Name": "Arcane Detonation",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 135753,
+    "Icon": "Interface\\ICONS\\Spell_Arcane_StarFire.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
   },
   {
     "ID": 23735,
@@ -20870,6 +21210,30 @@
     "HotfixPushID": 113341
   },
   {
+    "ID": 23947,
+    "Name": "Power Word: Fortitude",
+    "Subtext": "Rank 5",
+    "Description": "Power infuses the target increasing their Stamina by $M1 for $d.",
+    "AuraDescription": "Increases Stamina by $M1.",
+    "SchoolMask": 2,
+    "SpellIconFileDataID": 135987,
+    "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 23948,
+    "Name": "Power Word: Fortitude",
+    "Subtext": "Rank 6",
+    "Description": "Power infuses the target increasing their Stamina by $M1 for $d.",
+    "AuraDescription": "Increases Stamina by $M1.",
+    "SchoolMask": 2,
+    "SpellIconFileDataID": 135987,
+    "Icon": "Interface\\ICONS\\Spell_Holy_WordFortitude.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
     "ID": 24112,
     "Name": "Poison Shock",
     "SchoolMask": 8,
@@ -20920,6 +21284,26 @@
     "HotfixPushID": 112864
   },
   {
+    "ID": 24251,
+    "Name": "Zulian Slice",
+    "Description": "Slices the enemy for $s1 Nature damage.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136235,
+    "Icon": "Interface\\ICONS\\TEMP.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
+    "ID": 24254,
+    "Name": "Serpent's Hiss",
+    "Description": "Blasts the enemy with poison for $s1 Nature damage.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136235,
+    "Icon": "Interface\\ICONS\\TEMP.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
     "ID": 24274,
     "Name": "Hammer of Wrath",
     "Subtext": "Rank 2",
@@ -20940,6 +21324,17 @@
     "Icon": "Interface\\ICONS\\Ability_ThunderClap.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 24360,
+    "Name": "Greater Dreamless Sleep",
+    "Description": "Puts the imbiber in a dreamless sleep for $d.  During that time the imbiber heals $o2 Health and $o3 Mana.",
+    "AuraDescription": "Dreamless Sleep.",
+    "SchoolMask": 32,
+    "SpellIconFileDataID": 136090,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Sleep.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115185
   },
   {
     "ID": 24361,
@@ -21133,7 +21528,7 @@
     "SpellIconFileDataID": 136057,
     "Icon": "Interface\\ICONS\\Spell_Nature_MoonGlow.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113283
+    "HotfixPushID": 112709
   },
   {
     "ID": 24932,
@@ -21320,7 +21715,7 @@
     "SpellIconFileDataID": 132353,
     "Icon": "Interface\\ICONS\\Ability_Warrior_Revenge.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113170
+    "HotfixPushID": 112758
   },
   {
     "ID": 25289,
@@ -21344,7 +21739,7 @@
     "SpellIconFileDataID": 135970,
     "Icon": "Interface\\ICONS\\Spell_Holy_SealOfWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 25291,
@@ -21356,7 +21751,7 @@
     "SpellIconFileDataID": 135906,
     "Icon": "Interface\\ICONS\\Spell_Holy_FistOfJustice.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 25292,
@@ -21586,6 +21981,17 @@
     "HotfixPushID": 113341
   },
   {
+    "ID": 25362,
+    "Name": "Strength of Earth",
+    "Subtext": "Rank 5",
+    "AuraDescription": "Increases Strength by $s1.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136023,
+    "Icon": "Interface\\ICONS\\Spell_Nature_EarthBindTotem.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
     "ID": 25661,
     "Name": "Increased Stamina",
     "Description": "Increases Stamina by $s1 for $d.",
@@ -21605,6 +22011,37 @@
     "Icon": "Interface\\ICONS\\Spell_Misc_Food.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114056
+  },
+  {
+    "ID": 25696,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 25701,
+    "Name": "Brain Food",
+    "Description": "Restores $o1 mana over $d.  Must remain seated while eating.",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 133906,
+    "Icon": "Interface\\ICONS\\INV_Misc_Fish_20.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 25703,
+    "Name": "Brain Food",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 133906,
+    "Icon": "Interface\\ICONS\\INV_Misc_Fish_20.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
   },
   {
     "ID": 25752,
@@ -21645,7 +22082,7 @@
     "SpellIconFileDataID": 135908,
     "Icon": "Interface\\ICONS\\Spell_Holy_GreaterBlessingofKings.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 25804,
@@ -21690,6 +22127,27 @@
     "HotfixPushID": 112709
   },
   {
+    "ID": 25887,
+    "Name": "Brain Food",
+    "Description": "Restores $o1 mana over $d.  Must remain seated while eating.",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 133907,
+    "Icon": "Interface\\ICONS\\INV_Misc_Fish_21.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 25889,
+    "Name": "Brain Food",
+    "AuraDescription": "Restores $/5;s1 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 133907,
+    "Icon": "Interface\\ICONS\\INV_Misc_Fish_21.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
     "ID": 25894,
     "Name": "Greater Blessing of Wisdom",
     "Subtext": "Rank 1",
@@ -21699,7 +22157,7 @@
     "SpellIconFileDataID": 135912,
     "Icon": "Interface\\ICONS\\Spell_Holy_GreaterBlessingofWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 25898,
@@ -21710,7 +22168,7 @@
     "SpellIconFileDataID": 135993,
     "Icon": "Interface\\ICONS\\Spell_Magic_GreaterBlessingofKings.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 25903,
@@ -21755,7 +22213,7 @@
     "SpellIconFileDataID": 135908,
     "Icon": "Interface\\ICONS\\Spell_Holy_GreaterBlessingofKings.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 25918,
@@ -21767,7 +22225,7 @@
     "SpellIconFileDataID": 135912,
     "Icon": "Interface\\ICONS\\Spell_Holy_GreaterBlessingofWisdom.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 25941,
@@ -21856,6 +22314,170 @@
     "HotfixPushID": 112864
   },
   {
+    "ID": 26239,
+    "Name": "Winter Reveler - Human Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26240,
+    "Name": "Winter Reveler - Human Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26241,
+    "Name": "Winter Reveler - Dwarf Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26242,
+    "Name": "Winter Reveler - Dwarf Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26243,
+    "Name": "Winter Reveler - Goblin Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26244,
+    "Name": "Winter Reveler - Goblin Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26245,
+    "Name": "Winter Reveler - Night Elf Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26246,
+    "Name": "Winter Reveler - Night Elf Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26247,
+    "Name": "Winter Reveler - Orc Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26248,
+    "Name": "Winter Reveler - Orc Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26249,
+    "Name": "Winter Reveler - Tauren Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26250,
+    "Name": "Winter Reveler - Tauren Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26251,
+    "Name": "Winter Reveler - Troll Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26252,
+    "Name": "Winter Reveler - Troll Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26253,
+    "Name": "Winter Reveler - Undead Female",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26254,
+    "Name": ".Winter Reveler - Undead Male",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
+    "ID": 26261,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 26274,
+    "Name": "PX-238 Winter Wondervolt",
+    "AuraDescription": "Happy Holidays!",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135849,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostShock.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115247
+  },
+  {
     "ID": 26276,
     "Name": "Greater Firepower",
     "Description": "Increases spell fire damage by up to $s1 for $d.",
@@ -21897,6 +22519,16 @@
     "HotfixPushID": 113837
   },
   {
+    "ID": 26402,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
     "ID": 26406,
     "Name": "Holiday - Lunar Teleport Cap: Stormwind",
     "Description": "Teleports the caster to the Stormwind.",
@@ -21934,6 +22566,26 @@
     "Icon": "Interface\\ICONS\\Spell_Arcane_TeleportMoonglade.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112864
+  },
+  {
+    "ID": 26473,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
+    "ID": 26475,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
   },
   {
     "ID": 26523,
@@ -22084,6 +22736,17 @@
     "HotfixPushID": 113548
   },
   {
+    "ID": 27652,
+    "Name": "Elixir of Resistance",
+    "Description": "Increases all magical resistances by $s1 for $d.",
+    "AuraDescription": "Magical resistances increased by $s1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134801,
+    "Icon": "Interface\\ICONS\\INV_Potion_21.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
     "ID": 27653,
     "Name": "Elixir of Dodging",
     "Description": "Increases chance to dodge by $s1% for $d.",
@@ -22125,7 +22788,7 @@
     "SpellIconFileDataID": 135946,
     "Icon": "Interface\\ICONS\\Spell_Holy_PrayerofSpirit.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 27683,
@@ -22136,7 +22799,7 @@
     "SpellIconFileDataID": 135945,
     "Icon": "Interface\\ICONS\\Spell_Holy_PrayerofShadowProtection.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115039
   },
   {
     "ID": 27700,
@@ -22221,7 +22884,7 @@
     "SpellIconFileDataID": 135898,
     "Icon": "Interface\\ICONS\\Spell_Holy_DivineSpirit.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
   },
   {
     "ID": 27851,
@@ -22361,7 +23024,7 @@
     "SpellIconFileDataID": 136099,
     "Icon": "Interface\\ICONS\\Spell_Nature_StormReach.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113282
+    "HotfixPushID": 112709
   },
   {
     "ID": 29007,
@@ -22392,7 +23055,7 @@
     "SpellIconFileDataID": 136032,
     "Icon": "Interface\\ICONS\\Spell_Nature_EyeOfTheStorm.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113282
+    "HotfixPushID": 112864
   },
   {
     "ID": 29101,
@@ -22526,7 +23189,7 @@
     "SpellIconFileDataID": 132292,
     "Icon": "Interface\\ICONS\\Ability_Rogue_Eviscerate.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 112900
   },
   {
     "ID": 31018,
@@ -23055,6 +23718,17 @@
     "HotfixPushID": 112720
   },
   {
+    "ID": 64659,
+    "Name": "Venomhide Ravasaur",
+    "Description": "Summons and dismisses a rideable Venomhide Ravasaur.",
+    "AuraDescription": "$?j1g[Increases ground speed by $j1g%. ][]",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132253,
+    "Icon": "Interface\\ICONS\\Ability_Mount_Raptor.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115133
+  },
+  {
     "ID": 66842,
     "Name": "Call of the Elements",
     "Description": "Simultaneously places up to 4 totems specified in the Totem Bar.",
@@ -23095,6 +23769,27 @@
     "HotfixPushID": 112864
   },
   {
+    "ID": 350025,
+    "Name": "Frostbolt",
+    "Description": "Launches a bolt of frost at the enemy, causing $s2 Frost damage and slowing movement speed by $s1% for $d.",
+    "AuraDescription": "Movement slowed by $s1%.",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135846,
+    "Icon": "Interface\\ICONS\\Spell_Frost_FrostBolt02.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
+    "ID": 350026,
+    "Name": "Shadow Bolt",
+    "Description": "Sends a shadowy bolt at the enemy, causing $s1 Shadow damage.",
+    "SchoolMask": 32,
+    "SpellIconFileDataID": 136197,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_ShadowBolt.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
     "ID": 364161,
     "Name": "Arcane Intellect",
     "Subtext": "Rank 2",
@@ -23104,7 +23799,19 @@
     "SpellIconFileDataID": 135932,
     "Icon": "Interface\\ICONS\\Spell_Holy_MagicalSentry.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113341
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 364163,
+    "Name": "Mark of the Wild",
+    "Subtext": "Rank 6",
+    "Description": "Increases the friendly target's armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.",
+    "AuraDescription": "Increases armor by $s1, all attributes by $s2 and all resistances by $s3.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136078,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Regeneration.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
   },
   {
     "ID": 366305,
@@ -23225,7 +23932,7 @@
     "SpellIconFileDataID": 236221,
     "Icon": "Interface\\ICONS\\Ability_Mage_MissileBarrage.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113455
+    "HotfixPushID": 112864
   },
   {
     "ID": 400589,
@@ -23698,6 +24405,16 @@
     "HotfixPushID": 113279
   },
   {
+    "ID": 426065,
+    "Name": "Infusion of Light",
+    "Description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by ${$m1/-1000}.1 sec for $437063d.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 236254,
+    "Icon": "Interface\\ICONS\\Ability_Paladin_InfusionofLight.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115007
+  },
+  {
     "ID": 429960,
     "Name": "Well-Rested Tracking Aura",
     "SchoolMask": 1,
@@ -23774,6 +24491,17 @@
     "Icon": "Interface\\ICONS\\Ability_Shaman_TotemRelocation.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113282
+  },
+  {
+    "ID": 437063,
+    "Name": "Infusion of Light",
+    "Description": "Reduces the cast time of your Holy Light spell.",
+    "AuraDescription": "Reduces the cast time of your Holy Light spell by ${$w/1000}.1 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 236254,
+    "Icon": "Interface\\ICONS\\Ability_Paladin_InfusionofLight.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115007
   },
   {
     "ID": 437138,
@@ -23948,6 +24676,16 @@
     "HotfixPushID": 114241
   },
   {
+    "ID": 446714,
+    "Name": "Drink",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132794,
+    "Icon": "Interface\\ICONS\\INV_DRINK_07.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
+  },
+  {
     "ID": 447586,
     "Name": "Summon Treant Allies",
     "Description": "Summons $s1 $lTreant Ally:Treant Allies; to accompany the caster until dismissed.",
@@ -24066,7 +24804,7 @@
     "SpellIconFileDataID": 135763,
     "Icon": "Interface\\ICONS\\Spell_Arcane_TeleportStormWind.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114329
+    "HotfixPushID": 112864
   },
   {
     "ID": 460940,
@@ -24107,6 +24845,17 @@
     "Icon": "Interface\\ICONS\\TEMP.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113837
+  },
+  {
+    "ID": 461632,
+    "Name": "Stratholme Holy Water",
+    "Description": "Restores $o1 mana over $d.  Must remain seated while drinking.",
+    "AuraDescription": "Restores $/5;s2 mana per second.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 236211,
+    "Icon": "Interface\\ICONS\\Ability_Mage_ConjureFoodRank12.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115255
   },
   {
     "ID": 462374,
@@ -24762,6 +25511,43 @@
     "HotfixPushID": 112758
   },
   {
+    "ID": 1229513,
+    "Name": "Boosted Intellect",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135740,
+    "Icon": "Interface\\ICONS\\Spell_Arcane_MindMastery.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1229718,
+    "Name": "Boosted Spirit",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 236225,
+    "Icon": "Interface\\ICONS\\Ability_Mage_StudentOfTheMind.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1229736,
+    "Name": "Campfire",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135805,
+    "Icon": "Interface\\ICONS\\Spell_Fire_Fire.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115009
+  },
+  {
+    "ID": 1229739,
+    "Name": "Welcoming Campfire",
+    "AuraDescription": "Grants various camp benefits after $d spent sitting near the campfire, based on what additional camp objects are placed near the campfire.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135805,
+    "Icon": "Interface\\ICONS\\Spell_Fire_Fire.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115009
+  },
+  {
     "ID": 1229741,
     "Name": "Camp Benefits",
     "AuraDescription": "Gained the following camp benefits:\r\n\r\n$?a1230587[Mana Well: Restores $1230587w1 Mana every $1230587t seconds.\r\n\r\n][]$?a1230172[Sharpening Wheel: Strength increased by $1230172w1.\r\n\r\n][]$?a1230653[Enchanted Lute: Armor increased by $1230653w1, all attributes increased by $1230653w2, and all resistances increased by $1230653w3.\r\n\r\n][]$?a1230124[First Aid Kit: Stamina increased by $1230124w1.\r\n\r\n][]$?a1230098[Fish Bowl: All stats increased by $1230098w1%.\r\n\r\n][]$?a1229513[Incense Candle: Intellect increased by $1229513w1.\r\n\r\n][]$?a1230164[Lodestone: Melee Attack Power increased by $1230164w1.\r\n\r\n][]$?a1229519[Camp Chair: Critical strike chance with all spells and attacks increased by $1229519w1%.\r\n\r\n][]$?a1229718[Faction Banner: Spirit increased by $1229718w1.][]",
@@ -24770,6 +25556,51 @@
     "Icon": "Interface\\ICONS\\INV_Camelot_Camping_CampBenefits.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113837
+  },
+  {
+    "ID": 1230098,
+    "Name": "Boosted Stats",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135979,
+    "Icon": "Interface\\ICONS\\Spell_Holy_SummonChampion.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1230124,
+    "Name": "Boosted Stamina",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136077,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Regenerate.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1230164,
+    "Name": "Boosted Attack Power",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136101,
+    "Icon": "Interface\\ICONS\\Spell_Nature_Strength.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1230587,
+    "Name": "Boosted Mana Regeneration",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 237551,
+    "Icon": "Interface\\ICONS\\Spell_Magic_ManaGain.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
+  },
+  {
+    "ID": 1230653,
+    "Name": "Boosted Stats",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135879,
+    "Icon": "Interface\\ICONS\\Spell_Holy_BlessingOfAgility.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115194
   },
   {
     "ID": 1231902,
@@ -25367,6 +26198,28 @@
     "HotfixPushID": 112864
   },
   {
+    "ID": 1245244,
+    "Name": "Minor Arcane Elixir",
+    "Description": "Increases spell damage by up to $s1 for $d.",
+    "AuraDescription": "Magical damage dealt by spells and abilities is increased by up to $s1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134728,
+    "Icon": "Interface\\ICONS\\INV_Potion_106.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1245249,
+    "Name": "Elixir of Minor Force",
+    "Description": "Increases Physical damage by $s1 for $d.",
+    "AuraDescription": "Increased melee damage by $s1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134857,
+    "Icon": "Interface\\ICONS\\INV_Potion_77.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
     "ID": 1247526,
     "Name": "Open Letter",
     "Description": "Tear open the envelope to reveal the writ.",
@@ -25957,6 +26810,292 @@
     "Icon": "Interface\\ICONS\\Trade_Alchemy_DPotion_D12.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112709
+  },
+  {
+    "ID": 1250918,
+    "Name": "Elixir of Cunning",
+    "Description": "Drink to gain $s1 Agility and Intellect. Lasts for $d.",
+    "AuraDescription": "Agility and Intellect increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134794,
+    "Icon": "Interface\\ICONS\\INV_Potion_166.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250920,
+    "Name": "Elixir of the Phalanx",
+    "Description": "Drink to gain $s1 Maximum Health and $s2 Armor. Lasts for $d.",
+    "AuraDescription": "Maximum Health increased by $w1 and Armor increased by $w2.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 967529,
+    "Icon": "Interface\\ICONS\\Trade_Alchemy_DPotion_A25.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250922,
+    "Name": "Minor Cleric's Elixir",
+    "Description": "Drink to increase healing done by spells and effects by up to $s1. Lasts $d.",
+    "AuraDescription": "Healing done by spells and effects increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 967524,
+    "Icon": "Interface\\ICONS\\Trade_Alchemy_DPotion_A17.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250924,
+    "Name": "Lesser Cleric's Elixir",
+    "Description": "Drink to increase healing done by spells and effects by up to $s1. Lasts $d.",
+    "AuraDescription": "Healing done by spells and effects increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134752,
+    "Icon": "Interface\\ICONS\\INV_Potion_128.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250925,
+    "Name": "Cleric's Elixir",
+    "Description": "Drink to increase healing done by spells and effects by up to $s1. Lasts $d.",
+    "AuraDescription": "Healing done by spells and effects increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134764,
+    "Icon": "Interface\\ICONS\\INV_Potion_139.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250926,
+    "Name": "Greater Cleric's Elixir",
+    "Description": "Drink to increase healing done by spells and effects by up to $s1. Lasts $d.",
+    "AuraDescription": "Healing done by spells and effects increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134777,
+    "Icon": "Interface\\ICONS\\INV_Potion_150.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250928,
+    "Name": "Elixir of Fortitude",
+    "Description": "Drink to increase your maximum health by $s1. Lasts for $d.",
+    "AuraDescription": "Maximum health is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134824,
+    "Icon": "Interface\\ICONS\\INV_Potion_44.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250931,
+    "Name": "Elixir of Greater Fortitude",
+    "Description": "Drink to increase your maximum health by $s1. Lasts for $d.",
+    "AuraDescription": "Maximum health is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134825,
+    "Icon": "Interface\\ICONS\\INV_Potion_45.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250932,
+    "Name": "Elixir of Wicked Regeneration",
+    "Description": "Drink to restore $s1 health and $s2 mana every 5 sec. Lasts for $d.",
+    "AuraDescription": "Regenerate $w1 health and $w2 mana every 5 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 967526,
+    "Icon": "Interface\\ICONS\\Trade_Alchemy_DPotion_A22.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250940,
+    "Name": "Elixir of the Owl",
+    "Description": "Drink to increase your Intellect by $s1 and chance to critically hit by $s2%. Lasts for $d.",
+    "AuraDescription": "Your intellect is increased by $w1 and your chance to critically hit is increased by $w2%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134792,
+    "Icon": "Interface\\ICONS\\INV_Potion_164.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250941,
+    "Name": "Elixir of Sages",
+    "Description": "Drink to increase your Spirit by $s1 and chance to critically hit by $s2%. Lasts for $d.",
+    "AuraDescription": "Your spirit is increased by $w1 and your chance to critically hit is increased by $w2%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134793,
+    "Icon": "Interface\\ICONS\\INV_Potion_165.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250942,
+    "Name": "Minor Mageblood Elixir",
+    "Description": "Drink to regenerate $s1 mana every 5 sec. Lasts for $d.",
+    "AuraDescription": "Regenerating $w1 mana every 5 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 967519,
+    "Icon": "Interface\\ICONS\\Trade_Alchemy_DPotion_A12.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250944,
+    "Name": "Lesser Mageblood Elixir",
+    "Description": "Drink to regenerate $s1 mana every 5 sec. Lasts for $d.",
+    "AuraDescription": "Regenerating $w1 mana every 5 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134750,
+    "Icon": "Interface\\ICONS\\INV_Potion_126.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250948,
+    "Name": "Greater Mageblood Elixir",
+    "Description": "Drink to regenerate $s1 mana every 5 sec. Lasts for $d.",
+    "AuraDescription": "Regenerating $w1 mana every 5 sec.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134796,
+    "Icon": "Interface\\ICONS\\INV_Potion_168.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250971,
+    "Name": "Lesser Arcane Elixir",
+    "Description": "Drink to increase spell damage by up to $s1. Lasts for $d.",
+    "AuraDescription": "Magical damage dealt by spells and abilities is increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134729,
+    "Icon": "Interface\\ICONS\\INV_Potion_107.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250972,
+    "Name": "Elixir of Nature Power",
+    "Description": "Drink to increase nature spell damage by up to $s1. Lasts for $d.",
+    "AuraDescription": "Nature damage dealt by spells and abilities is increased by up to $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134877,
+    "Icon": "Interface\\ICONS\\INV_Potion_97.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250974,
+    "Name": "Elixir of Minor Spirit",
+    "Description": "Drink to increase your Spirit by $s1. Lasts for $d.",
+    "AuraDescription": "Your Spirit is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134736,
+    "Icon": "Interface\\ICONS\\INV_Potion_113.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250976,
+    "Name": "Elixir of Lesser Spirit",
+    "Description": "Drink to increase your Spirit by $s1. Lasts for $d.",
+    "AuraDescription": "Your Spirit is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134737,
+    "Icon": "Interface\\ICONS\\INV_Potion_114.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250978,
+    "Name": "Elixir of Spirit",
+    "Description": "Drink to increase your Spirit by $s1. Lasts for $d.",
+    "AuraDescription": "Your Spirit is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134738,
+    "Icon": "Interface\\ICONS\\INV_Potion_115.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250979,
+    "Name": "Elixir of Greater Spirit",
+    "Description": "Drink to increase your Spirit by $s1. Lasts for $d.",
+    "AuraDescription": "Your Spirit is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134739,
+    "Icon": "Interface\\ICONS\\INV_Potion_116.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250981,
+    "Name": "Elixir of the Whale",
+    "Description": "Drink to increase your Spirit by $s1 and chance to critically hit by $s2%. Lasts for $d.",
+    "AuraDescription": "Your spirit is increased by $w1 and your chance to critically hit is increased by $w2%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134791,
+    "Icon": "Interface\\ICONS\\INV_Potion_163.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250984,
+    "Name": "Elixir of Strength",
+    "Description": "Drink to increase your Strength by $s1. Lasts for $d.",
+    "AuraDescription": "Your Strength is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134838,
+    "Icon": "Interface\\ICONS\\INV_Potion_58.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250985,
+    "Name": "Elixir of Ferocity",
+    "Description": "Drink to increase your Strength and Agility by $s1. Lasts for $d.",
+    "AuraDescription": "Your Strength and Agility are increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134789,
+    "Icon": "Interface\\ICONS\\INV_Potion_161.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250986,
+    "Name": "Elixir of the Grizzly",
+    "Description": "Drink to increase your Strength by $s1 and chance to critically hit by $s2%. Lasts for $d.",
+    "AuraDescription": "Your strength is increased by $w1 and your chance to critically hit is increased by $w2%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134788,
+    "Icon": "Interface\\ICONS\\INV_Potion_160.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1250988,
+    "Name": "Elixir of Lesser Intellect",
+    "Description": "Drink to increase your Intellect by $s1. Lasts for $d.",
+    "AuraDescription": "Your Intellect is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134823,
+    "Icon": "Interface\\ICONS\\INV_Potion_43.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
+  },
+  {
+    "ID": 1250989,
+    "Name": "Elixir of Intellect",
+    "Description": "Drink to increase your Intellect by $s1. Lasts for $d.",
+    "AuraDescription": "Your Intellect is increased by $w1.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134824,
+    "Icon": "Interface\\ICONS\\INV_Potion_44.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114992
   },
   {
     "ID": 1251286,
@@ -28001,7 +29140,7 @@
     "SpellIconFileDataID": 236219,
     "Icon": "Interface\\ICONS\\Ability_Mage_IncantersAbsorbtion.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113276
+    "HotfixPushID": 112864
   },
   {
     "ID": 1259719,
@@ -28096,14 +29235,36 @@
     "HotfixPushID": 113276
   },
   {
+    "ID": 1260189,
+    "Name": "Touch of the Grave",
+    "Subtext": "Racial Passive",
+    "Description": "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136157,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_FingerOfDeath.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114776
+  },
+  {
     "ID": 1260198,
     "Name": "Touch of the Grave",
-    "Description": "Steals life from target enemy equal to $1260189s1% of your maximum Health.",
+    "Description": "Steals life from target enemy, dealing $1260189s1% and restoring ${$1260189s1*1.25}% of your maximum Health.",
     "SchoolMask": 32,
     "SpellIconFileDataID": 136169,
     "Icon": "Interface\\ICONS\\Spell_Shadow_LifeDrain02.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114429
+    "HotfixPushID": 114776
+  },
+  {
+    "ID": 1260201,
+    "Name": "Touch of the Grave",
+    "Subtext": "Racial Passive",
+    "Description": "Your spells and attacks have a $h% chance to drain Health from the target, dealing up to $s1% and restoring ${$s1*1.25}% of your maximum Health.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136157,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_FingerOfDeath.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114776
   },
   {
     "ID": 1261770,
@@ -29072,7 +30233,7 @@
     "SpellIconFileDataID": 136197,
     "Icon": "Interface\\ICONS\\Spell_Shadow_ShadowBolt.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113841
+    "HotfixPushID": 115119
   },
   {
     "ID": 1269507,
@@ -29092,6 +30253,16 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_WispSplode.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114773
+  },
+  {
+    "ID": 1269525,
+    "Name": "Assimilation",
+    "Description": "$@spelldesc<1269532>\r\n",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136243,
+    "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115236
   },
   {
     "ID": 1269546,
@@ -29379,7 +30550,7 @@
     "SpellIconFileDataID": 132095,
     "Icon": "Interface\\ICONS\\Ability_Creature_Cursed_03.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113941
+    "HotfixPushID": 115127
   },
   {
     "ID": 1272982,
@@ -29743,7 +30914,7 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
   },
   {
     "ID": 1279719,
@@ -29753,7 +30924,7 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
   },
   {
     "ID": 1279721,
@@ -29763,7 +30934,67 @@
     "SpellIconFileDataID": 132222,
     "Icon": "Interface\\ICONS\\Ability_Marksmanship.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113959
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279949,
+    "Name": "Blizzard",
+    "Subtext": "Rank 6",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279976,
+    "Name": "Blizzard",
+    "Subtext": "Rank 1",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279977,
+    "Name": "Blizzard",
+    "Subtext": "Rank 2",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279978,
+    "Name": "Blizzard",
+    "Subtext": "Rank 3",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279979,
+    "Name": "Blizzard",
+    "Subtext": "Rank 4",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
+  },
+  {
+    "ID": 1279980,
+    "Name": "Blizzard",
+    "Subtext": "Rank 5",
+    "SchoolMask": 16,
+    "SpellIconFileDataID": 135857,
+    "Icon": "Interface\\ICONS\\Spell_Frost_IceStorm.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115252
   },
   {
     "ID": 1279983,
@@ -29841,6 +31072,26 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_StarFall.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114755
+  },
+  {
+    "ID": 1280471,
+    "Name": "Arcane Wrath",
+    "Description": "Causes $s1 Arcane damage to the target.",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 135730,
+    "Icon": "Interface\\ICONS\\Spell_Arcane_Arcane03.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114954
+  },
+  {
+    "ID": 1280472,
+    "Name": "Starsurge",
+    "Description": "Deals $s1 Arcane damage to the current target.",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 429383,
+    "Icon": "Interface\\ICONS\\Spell_Arcane_Invocation.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114954
   },
   {
     "ID": 1280564,
@@ -30140,6 +31391,16 @@
     "HotfixPushID": 114755
   },
   {
+    "ID": 1289131,
+    "Name": "Astral Weakness",
+    "AuraDescription": "Reduces Arcane and Nature resistances by $s1%. Increases Arcane and Nature damage taken by $s2%.",
+    "SchoolMask": 72,
+    "SpellIconFileDataID": 136057,
+    "Icon": "Interface\\ICONS\\Spell_Nature_MoonGlow.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114954
+  },
+  {
     "ID": 1289133,
     "Name": "Mass Insect Swarm",
     "Description": "The enemy target is swarmed by insects, decreasing their chance to hit with attacks by $s2% and causing $o1 Nature damage over $d.",
@@ -30277,6 +31538,16 @@
     "Icon": "Interface\\ICONS\\TRADE_ARCHAEOLOGY_BLACKENEDSTAFF.BLP",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112709
+  },
+  {
+    "ID": 1289723,
+    "Name": "Welcoming Campfire",
+    "AuraDescription": "Grants various camp benefits after $d spent sitting near the campfire. You may also craft using tradeskills, as long as you do not move.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135805,
+    "Icon": "Interface\\ICONS\\Spell_Fire_Fire.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115009
   },
   {
     "ID": 1290242,
@@ -30478,6 +31749,28 @@
     "Icon": "Interface\\ICONS\\Spell_Fire_SoulBurn.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 112864
+  },
+  {
+    "ID": 1293740,
+    "Name": "Flask of Natural Accuracy",
+    "Description": "Increases your Stamina by $s1. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain $s2% Hit Chance.\r\n\r\nLasts for $d. You can only have the effect of one flask at a time. This effect persists through death.",
+    "AuraDescription": "Stamina increased by $w1.\r\n\r\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain $w2% Hit Chance.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 463902,
+    "Icon": "Interface\\ICONS\\INV_PotionC_5.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
+  },
+  {
+    "ID": 1293741,
+    "Name": "Flask of Natural Aggression",
+    "Description": "Increases your Stamina by $s1. While in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain $s2% Critical Strike Chance.\r\n\r\nLasts for $d. You can only have the effect of one flask at a time. This effect persists through death.",
+    "AuraDescription": "Stamina increased by $w1.\r\n\r\nWhile in Mount Hyjal, Hyjal Summit, and the Barrow Deeps, you also gain $w2% Critical Strike Chance.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 463898,
+    "Icon": "Interface\\ICONS\\INV_PotionC_1.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115039
   },
   {
     "ID": 1293790,
@@ -30756,6 +32049,16 @@
     "HotfixPushID": 114896
   },
   {
+    "ID": 1295688,
+    "Name": "Tessa's Tonic",
+    "Description": "Restores $s1 mana and $s2 health.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134826,
+    "Icon": "Interface\\ICONS\\INV_Potion_46.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114776
+  },
+  {
     "ID": 1295719,
     "Name": "Rain of Chaos",
     "Description": "Calls down a rain of hellfire for $D, dealing $1295722s1 Fire damage every $1295722t1 sec to enemies in the area.\r\n",
@@ -30861,7 +32164,7 @@
     "SpellIconFileDataID": 135805,
     "Icon": "Interface\\ICONS\\Spell_Fire_Fire.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114759
+    "HotfixPushID": 114749
   },
   {
     "ID": 1297589,
@@ -31094,6 +32397,16 @@
     "Icon": "Interface\\ICONS\\Ability_BackStab.blp",
     "DataSource": "HotfixOnly",
     "HotfixPushID": 114983
+  },
+  {
+    "ID": 1300925,
+    "Name": "Resist Charm 10",
+    "Description": "Reduces the hit chance of Charm effects against you by $s1%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136235,
+    "Icon": "Interface\\ICONS\\TEMP.BLP",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114977
   },
   {
     "ID": 1300942,
@@ -31395,6 +32708,16 @@
     "HotfixPushID": 112864
   },
   {
+    "ID": 1303853,
+    "Name": "Gnomish Garbage",
+    "Description": "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132594,
+    "Icon": "Interface\\ICONS\\INV_Box_01.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115182
+  },
+  {
     "ID": 1304452,
     "Name": "Rallying Cry of the Dragonslayer",
     "Description": "Increases critical chance of spells and attacks by $s1%, increases Attack Power by $s2, and increases spell damage and healing by up to $s4 for $d.",
@@ -31403,7 +32726,7 @@
     "SpellIconFileDataID": 134153,
     "Icon": "Interface\\ICONS\\INV_Misc_Head_Dragon_01.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114329
+    "HotfixPushID": 114907
   },
   {
     "ID": 1304594,
@@ -31414,7 +32737,7 @@
     "SpellIconFileDataID": 135759,
     "Icon": "Interface\\ICONS\\Spell_Arcane_TeleportOrgrimmar.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114329
+    "HotfixPushID": 114907
   },
   {
     "ID": 1304678,
@@ -31425,7 +32748,7 @@
     "SpellIconFileDataID": 135763,
     "Icon": "Interface\\ICONS\\Spell_Arcane_TeleportStormWind.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114329
+    "HotfixPushID": 114907
   },
   {
     "ID": 1304690,
@@ -31619,6 +32942,26 @@
     "HotfixPushID": 114960
   },
   {
+    "ID": 1306749,
+    "Name": "Steadfast",
+    "AuraDescription": "Block Value increased by $s1%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 134915,
+    "Icon": "Interface\\ICONS\\INV_Relics_LibramofGrace.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115032
+  },
+  {
+    "ID": 1306765,
+    "Name": "Storm Shot",
+    "Description": "Strike your ranged target with a Storm Shot for $s1 Nature damage.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 135990,
+    "Icon": "Interface\\ICONS\\Spell_Lightning_LightningBolt01.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115235
+  },
+  {
     "ID": 1307014,
     "Name": "Old Gloomlurker Eye",
     "Description": "Increases your effective stealth detection level by ${$s1/5} for $d.",
@@ -31668,7 +33011,7 @@
     "SpellIconFileDataID": 132747,
     "Icon": "Interface\\ICONS\\INV_Chest_Plate12.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114213
+    "HotfixPushID": 114977
   },
   {
     "ID": 1307762,
@@ -31679,7 +33022,27 @@
     "SpellIconFileDataID": 132747,
     "Icon": "Interface\\ICONS\\INV_Chest_Plate12.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114213
+    "HotfixPushID": 114977
+  },
+  {
+    "ID": 1308131,
+    "Name": "Prism of Duality",
+    "Description": "Deals $s1 Nature damage. Deals $1308128s1 times as much damage to Elves.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 236151,
+    "Icon": "Interface\\ICONS\\Ability_Druid_Eclipse.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115233
+  },
+  {
+    "ID": 1308132,
+    "Name": "Prism of Duality",
+    "Description": "Deals $s1 Arcane damage. Deals $1308128s1 times as much damage to Elves.",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 236151,
+    "Icon": "Interface\\ICONS\\Ability_Druid_Eclipse.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115233
   },
   {
     "ID": 1308178,
@@ -31899,7 +33262,7 @@
     "SpellIconFileDataID": 134591,
     "Icon": "Interface\\ICONS\\INV_Pants_11.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114213
+    "HotfixPushID": 114977
   },
   {
     "ID": 1309243,
@@ -31910,6 +33273,48 @@
     "Icon": "Interface\\ICONS\\INV_Pants_11.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114213
+  },
+  {
+    "ID": 1309271,
+    "Name": "Shadowsong Prowler",
+    "Description": "Summons and dismisses a rideable warden saber.",
+    "AuraDescription": "$?j1g[Increases ground speed by $j1g%. ][]",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 7967614,
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115198
+  },
+  {
+    "ID": 1309283,
+    "Name": "!deepS",
+    "Description": "Increases movement speed while walking backwards by $s1% for $d1.",
+    "AuraDescription": "Increases backwards run speed by $s1%.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 965900,
+    "Icon": "Interface\\ICONS\\Ability_Rogue_Sprint_Blue.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114977
+  },
+  {
+    "ID": 1309318,
+    "Name": "Avatar of Vengeance",
+    "Description": "Increases Attack Power by $s1 for $d. This effect is doubled against Demons.",
+    "AuraDescription": "Attack Power increased by $s1. This effect is doubled against Demons.",
+    "SchoolMask": 32,
+    "SpellIconFileDataID": 7816729,
+    "Icon": "Interface\\ICONS\\INV_Sword_1H_RaidBarrowc60_D_01.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114977
+  },
+  {
+    "ID": 1309381,
+    "Name": "Mossmane Groverunner",
+    "Description": "Summons and dismisses a rideable moose.",
+    "AuraDescription": "$?j1g[Increases ground speed by $j1g%. ][]",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 7949972,
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115198
   },
   {
     "ID": 1309410,
@@ -32006,6 +33411,15 @@
     "HotfixPushID": 113908
   },
   {
+    "ID": 1310090,
+    "Name": "Camping",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 4777763,
+    "Icon": "interface\\ICONS\\INV_MagicalFishPet.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115009
+  },
+  {
     "ID": 1310185,
     "Name": "Tactical Mastery",
     "Description": "You retain up to $?s12295[${$m1+$12295m1}][$m1] Rage when you change Stances.",
@@ -32014,6 +33428,16 @@
     "Icon": "Interface\\ICONS\\Spell_Nature_EnchantArmor.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 113341
+  },
+  {
+    "ID": 1310222,
+    "Name": "Spearing Strike",
+    "Description": "A brutal attack that generates ${$s4/10} Rage and deals $s2% weapon damage. Deals an additional ${$s2*$s3}% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135124,
+    "Icon": "Interface\\ICONS\\INV_Spear_01.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 114967
   },
   {
     "ID": 1310315,
@@ -32479,6 +33903,15 @@
     "Icon": "Interface\\ICONS\\Ability_Vanish.blp",
     "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114339
+  },
+  {
+    "ID": 1315458,
+    "Name": "Spore Explosion",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 5382583,
+    "Icon": "Interface\\ICONS\\INV_Helm_Armor_Fungarian_D_01_Red.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115122
   },
   {
     "ID": 1315767,
@@ -33036,7 +34469,7 @@
     "SpellIconFileDataID": 1769069,
     "Icon": "Interface\\ICONS\\Ability_Vehicle_ShellShieldGenerator_Green.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113004
+    "HotfixPushID": 112709
   },
   {
     "ID": 1326057,
@@ -33111,7 +34544,7 @@
     "SpellIconFileDataID": 135882,
     "Icon": "Interface\\ICONS\\Spell_Holy_BlessingOfStrength.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 112843
+    "HotfixPushID": 112709
   },
   {
     "ID": 1326099,
@@ -33183,7 +34616,7 @@
     "SpellIconFileDataID": 463284,
     "Icon": "Interface\\ICONS\\spell_warlock_demonsoul.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114529
+    "HotfixPushID": 112709
   },
   {
     "ID": 1326203,
@@ -33278,7 +34711,7 @@
     "SpellIconFileDataID": 132507,
     "Icon": "Interface\\ICONS\\INV_Belt_18.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113016
+    "HotfixPushID": 112864
   },
   {
     "ID": 1326550,
@@ -33287,7 +34720,7 @@
     "SpellIconFileDataID": 132507,
     "Icon": "Interface\\ICONS\\INV_Belt_18.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 113016
+    "HotfixPushID": 112864
   },
   {
     "ID": 1326589,
@@ -34556,7 +35989,7 @@
     "SpellIconFileDataID": 135342,
     "Icon": "Interface\\ICONS\\INV_Sword_32.blp",
     "DataSource": "Db2PlusHotfix",
-    "HotfixPushID": 114623
+    "HotfixPushID": 113837
   },
   {
     "ID": 1329326,
@@ -35184,7 +36617,7 @@
     "SchoolMask": 2,
     "SpellIconFileDataID": 135915,
     "Icon": "Interface\\ICONS\\Spell_Holy_Heal.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114467
   },
   {
@@ -35195,7 +36628,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 135914,
     "Icon": "Interface\\ICONS\\Spell_Holy_HarmUndeadAura.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114476
   },
   {
@@ -35262,7 +36695,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114518
   },
   {
@@ -35312,7 +36745,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114518
   },
   {
@@ -35323,7 +36756,7 @@
     "SchoolMask": 4,
     "SpellIconFileDataID": 135826,
     "Icon": "Interface\\ICONS\\Spell_Fire_SelfDestruct.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114511
   },
   {
@@ -35334,7 +36767,7 @@
     "SchoolMask": 4,
     "SpellIconFileDataID": 135826,
     "Icon": "Interface\\ICONS\\Spell_Fire_SelfDestruct.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114511
   },
   {
@@ -35345,7 +36778,7 @@
     "SchoolMask": 4,
     "SpellIconFileDataID": 135826,
     "Icon": "Interface\\ICONS\\Spell_Fire_SelfDestruct.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114511
   },
   {
@@ -35394,7 +36827,7 @@
     "SchoolMask": 64,
     "SpellIconFileDataID": 136115,
     "Icon": "Interface\\ICONS\\Spell_Nature_WispHeal.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114755
   },
   {
@@ -35403,7 +36836,7 @@
     "SchoolMask": 64,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114755
   },
   {
@@ -35412,7 +36845,7 @@
     "SchoolMask": 8,
     "SpellIconFileDataID": 136012,
     "Icon": "Interface\\ICONS\\Spell_Nature_BloodLust.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114755
   },
   {
@@ -35421,7 +36854,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114760
   },
   {
@@ -35441,7 +36874,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136224,
     "Icon": "Interface\\ICONS\\Spell_Shadow_UnholyFrenzy.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114801
   },
   {
@@ -35450,7 +36883,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 4622457,
     "Icon": "Interface\\ICONS\\Ability_Evoker_EmeraldBlossom.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114810
   },
   {
@@ -35459,7 +36892,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114829
   },
   {
@@ -35468,7 +36901,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114829
   },
   {
@@ -35477,7 +36910,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136243,
     "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114835
   },
   {
@@ -35487,7 +36920,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136222,
     "Icon": "Interface\\ICONS\\Spell_Shadow_Teleport.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114829
   },
   {
@@ -35496,7 +36929,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 133859,
     "Icon": "Interface\\ICONS\\INV_Misc_EngGizmos_01.blp",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114594
   },
   {
@@ -35506,7 +36939,7 @@
     "SchoolMask": 1,
     "SpellIconFileDataID": 136235,
     "Icon": "Interface\\ICONS\\TEMP.BLP",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114864
   },
   {
@@ -35516,7 +36949,161 @@
     "SchoolMask": 8,
     "SpellIconFileDataID": 136235,
     "Icon": "Interface\\ICONS\\TEMP.BLP",
-    "DataSource": "HotfixOnly",
+    "DataSource": "Db2PlusHotfix",
     "HotfixPushID": 114864
+  },
+  {
+    "ID": 1336299,
+    "Name": "Poison Charge",
+    "Description": "Charges an enemy and causes poison damage to all within 10 yards of the target.",
+    "AuraDescription": "$s2 Nature damage inflicted every $t2 sec.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136016,
+    "Icon": "Interface\\ICONS\\Spell_Nature_CorrosiveBreath.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115027
+  },
+  {
+    "ID": 1336382,
+    "Name": "[DNT] Weakened Damage",
+    "Description": "Damage reduced by $s1%",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132223,
+    "Icon": "Interface\\ICONS\\Ability_MeleeDamage.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115050
+  },
+  {
+    "ID": 1336600,
+    "Name": "[DNT] Generic Reset",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136243,
+    "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115090
+  },
+  {
+    "ID": 1336640,
+    "Name": "(DNT) Teleport Corpse",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136243,
+    "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115139
+  },
+  {
+    "ID": 1336677,
+    "Name": "[DNT] Event Proc",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136243,
+    "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115155
+  },
+  {
+    "ID": 1336678,
+    "Name": "[DNT] Heal Proc",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136243,
+    "Icon": "Interface\\ICONS\\Trade_Engineering.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115155
+  },
+  {
+    "ID": 1337177,
+    "Name": "Fireball",
+    "Subtext": "Rank 1",
+    "Description": "Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.",
+    "AuraDescription": "$s2 Fire damage every $t2 seconds.",
+    "SchoolMask": 4,
+    "SpellIconFileDataID": 135812,
+    "Icon": "Interface\\ICONS\\Spell_Fire_FlameBolt.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
+    "ID": 1337178,
+    "Name": "Lesser Heal",
+    "Subtext": "Rank 2",
+    "Description": "Heal your target for $s1.",
+    "SchoolMask": 2,
+    "SpellIconFileDataID": 135929,
+    "Icon": "Interface\\ICONS\\Spell_Holy_LesserHeal.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115203
+  },
+  {
+    "ID": 1337215,
+    "Name": "Reckless Swings",
+    "Description": "Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.",
+    "AuraDescription": "Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132334,
+    "Icon": "Interface\\ICONS\\Ability_Warrior_BloodFrenzy.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115209
+  },
+  {
+    "ID": 1337225,
+    "Name": "Death Wish",
+    "Description": "When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.",
+    "AuraDescription": "Increases physical damage by $12328w1%.  Reduces armor and all resistances by $12328w3%.  Immune to Fear effects.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 136146,
+    "Icon": "Interface\\ICONS\\Spell_Shadow_DeathPact.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115209
+  },
+  {
+    "ID": 1337226,
+    "Name": "Arcane Blast",
+    "Description": "Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain $s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d.",
+    "AuraDescription": "Spell damage increased by $400573w1% of Intellect and mana cost of Arcane Blast increased by $400573w2%.",
+    "SchoolMask": 64,
+    "SpellIconFileDataID": 135735,
+    "Icon": "Interface\\ICONS\\Spell_Arcane_Blast.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115212
+  },
+  {
+    "ID": 1337371,
+    "Name": "Poison Bolt",
+    "Description": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec. for $d.",
+    "AuraDescription": "Nature damage inflicted every $t2 sec.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136016,
+    "Icon": "Interface\\ICONS\\Spell_Nature_CorrosiveBreath.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115214
+  },
+  {
+    "ID": 1337373,
+    "Name": "Chain Lightning",
+    "Description": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, causing Nature damage to each.",
+    "SchoolMask": 8,
+    "SpellIconFileDataID": 136015,
+    "Icon": "Interface\\ICONS\\Spell_Nature_ChainLightning.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115214
+  },
+  {
+    "ID": 1337374,
+    "Name": "Charge",
+    "Description": "Charges an enemy, knocking it back and inflicting normal damage plus $s3.",
+    "AuraDescription": "Stunned.",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 132337,
+    "Icon": "Interface\\ICONS\\Ability_Warrior_Charge.blp",
+    "DataSource": "Db2PlusHotfix",
+    "HotfixPushID": 115214
+  },
+  {
+    "ID": 1337545,
+    "Name": "Warlock Pet Scaling",
+    "SchoolMask": 1,
+    "SpellIconFileDataID": 135861,
+    "Icon": "Interface\\ICONS\\Spell_Frost_SummonWaterElemental.blp",
+    "DataSource": "HotfixOnly",
+    "HotfixPushID": 115243
   }
 ]
